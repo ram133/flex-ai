@@ -1,0 +1,5 @@
+# Start minimal. Add only what you actually use.
+# openai>=1.0.0          # if using OpenAI-compatible endpoints (including xAI)
+# anthropic>=0.34.0
+# python-dotenv
+# requests
