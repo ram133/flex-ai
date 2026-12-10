@@ -9,6 +9,14 @@ Built for people who want results in weeks, not years.
 
 ---
 
+## Live Interface
+
+**Telegram bot (ready now):** [t.me/AIflex2BOT](https://t.me/AIflex2BOT)
+
+Talk to it. Get the daily insight. See the loop. Then come back here for the full system.
+
+---
+
 ## Why this exists
 
 In late 2026 the highest-ROI use of AI is no longer "ask it questions."  
@@ -57,7 +65,10 @@ You only spend time on the highest-leverage decisions.
 
 ## What's included
 
-### 1. Daily Content Engine
+### 1. Live Telegram Bot
+[t.me/AIflex2BOT](https://t.me/AIflex2BOT) — daily insights, the leverage loop, and the entry point for the system.
+
+### 2. Daily Content Engine
 Templates + prompts that produce:
 - Sharp short-form posts
 - Longer insight pieces
@@ -65,19 +76,19 @@ Templates + prompts that produce:
 - Newsletter sections
 - Video / image prompts
 
-### 2. Distribution Layer
+### 3. Distribution Layer
 Ready GitHub Actions + simple scripts for:
 - X (Twitter)
 - Telegram
 - Newsletter platforms
 - Optional: LinkedIn, Reddit, etc.
 
-### 3. Capture & Convert Toolkit
+### 4. Capture & Convert Toolkit
 - Lead magnets that actually convert
 - Simple product templates (digital assets, services, affiliates)
 - Audience segmentation starter
 
-### 4. Agent Harness (lightweight)
+### 5. Agent Harness (lightweight)
 A minimal agent setup that can:
 - Research a topic
 - Generate content variants
@@ -86,17 +97,15 @@ A minimal agent setup that can:
 
 Designed to work with Grok, Claude, local models, or whatever you already pay for.
 
-### 5. Measurement
-Simple dashboards and logging so you know what is actually moving the needle.
-
 ---
 
 ## Quick Start (15 minutes)
 
-1. Fork this repo
-2. Copy `.env.example` → `.env` and add your keys (start with just one platform)
-3. Enable the daily GitHub Action (or run locally)
-4. Post the first piece of content today
+1. Talk to the bot: [t.me/AIflex2BOT](https://t.me/AIflex2BOT)
+2. Fork this repo
+3. Copy `.env.example` → `.env` and add your keys
+4. Enable the daily GitHub Action (or run locally)
+5. Post the first piece of content today
 
 Detailed setup guides are in `/docs`.
 
@@ -122,8 +131,6 @@ This system is designed so income can appear early:
 - Audience-backed products (newsletter sponsorships, paid community, etc.)
 - Open-core / paid hosted versions if you want to productize the system itself
 
-The repo includes starter templates for the first three.
-
 ---
 
 ## Who this is for
@@ -139,6 +146,7 @@ The repo includes starter templates for the first three.
 
 - [x] Core content + distribution loop
 - [x] GitHub Actions daily runner
+- [x] Live Telegram bot
 - [ ] One-click local agent setup
 - [ ] Better scoring / ranking of content
 - [ ] Multi-agent collaboration patterns
@@ -156,4 +164,4 @@ If you make money or build something powerful with it, consider starring the rep
 **Start today.**  
 The people who win the next cycle are the ones who turn AI into a compounding system instead of a toy.
 
-→ [Get started](docs/quickstart.md)
+→ [Telegram bot](https://t.me/AIflex2BOT)  ·  [Quickstart](docs/quickstart.md)  ·  [Telegram docs](docs/telegram.md)
