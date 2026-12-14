@@ -11,8 +11,9 @@ This system turns AI into a **personal leverage engine** that compounds daily.
 
 [![Telegram](https://img.shields.io/badge/Bot-t.me%2FAIflex2BOT-26A5E4)](https://t.me/AIflex2BOT)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/ram133)
 
-> Star this repo if the system helps you. Share it with builders who need leverage.
+> **Star this repo** if the system helps you. **Watch** for updates. Share it with builders who need leverage.
 
 ---
 
@@ -120,8 +121,19 @@ Detailed setup guides are in `/docs`.
 - High-ticket services once you have proof ([services](https://github.com/ram133/services))
 - Audience-backed products
 - Open-core / optional paid versions later if desired
+- Support via [GitHub Sponsors](https://github.com/sponsors/ram133)
 
 All core infrastructure stays free.
+
+---
+
+## Ecosystem
+
+- [NEWS](https://github.com/ram133/NEWS) — Free daily AI newsletter (Watch for free delivery)
+- [GROK](https://github.com/ram133/GROK) — Personal AI Agent Toolkit
+- [Affiliates27bot](https://t.me/Affiliates27bot) — Free referral / affiliate engine
+- [Digital Factory](https://github.com/ram133/digital_factory) — Full catalog
+- [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
 
 ---
 
@@ -158,4 +170,6 @@ If you make money or build something powerful with it, consider starring the rep
 **Start today.**  
 The people who win the next cycle are the ones who turn AI into a compounding system instead of a toy.
 
-→ [Telegram bot](https://t.me/AIflex2BOT) · [Digital Factory](https://github.com/ram133/digital_factory) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md) · [NEWS](https://github.com/ram133/NEWS)
+→ [Telegram bot](https://t.me/AIflex2BOT) · [Digital Factory](https://github.com/ram133/digital_factory) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md) · [NEWS](https://github.com/ram133/NEWS) · [Affiliates27bot](https://t.me/Affiliates27bot)
+
+Built with free infrastructure only · Guam (ChST)
