@@ -1,19 +1,18 @@
 # Flex AI
 
-**The fastest path from zero to real influence, income, and leverage using AI agents.**
+**The fastest path from zero to real influence, income, and leverage using AI agents.**  
+Free to start. Free infrastructure. Built for results in weeks, not years.
 
 Most people use AI as a chatbot.  
 This system turns AI into a **personal leverage engine** that compounds daily.
 
-Built for people who want results in weeks, not years.
+**Telegram bot (ready now):** [t.me/AIflex2BOT](https://t.me/AIflex2BOT)  
+**Hub:** [Digital Factory](https://github.com/ram133/digital_factory) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md) · [Start Here](https://github.com/ram133/start-here)
 
----
+[![Telegram](https://img.shields.io/badge/Bot-t.me%2FAIflex2BOT-26A5E4)](https://t.me/AIflex2BOT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-## Live Interface
-
-**Telegram bot (ready now):** [t.me/AIflex2BOT](https://t.me/AIflex2BOT)
-
-Talk to it. Get the daily insight. See the loop. Then come back here for the full system.
+> Star this repo if the system helps you. Share it with builders who need leverage.
 
 ---
 
@@ -83,10 +82,13 @@ Ready GitHub Actions + simple scripts for:
 - Newsletter platforms
 - Optional: LinkedIn, Reddit, etc.
 
+Pair it with [cross-post-automation](https://github.com/ram133/cross-post-automation) for even wider free distribution.
+
 ### 4. Capture & Convert Toolkit
 - Lead magnets that actually convert
 - Simple product templates (digital assets, services, affiliates)
 - Audience segmentation starter
+- Direct path into [Affiliates27bot](https://t.me/Affiliates27bot) for referral monetization
 
 ### 5. Agent Harness (lightweight)
 A minimal agent setup that can:
@@ -95,7 +97,7 @@ A minimal agent setup that can:
 - Score and rank them
 - Suggest next actions
 
-Designed to work with Grok, Claude, local models, or whatever you already pay for.
+Designed to work with Grok, Claude, local models, or whatever you already have access to.
 
 ---
 
@@ -111,6 +113,18 @@ Detailed setup guides are in `/docs`.
 
 ---
 
+## Free Monetization Paths Built In
+
+- Digital products (guides, templates, prompt packs, mini-tools)
+- Affiliate offers via [Affiliates27bot](https://t.me/Affiliates27bot)
+- High-ticket services once you have proof ([services](https://github.com/ram133/services))
+- Audience-backed products
+- Open-core / optional paid versions later if desired
+
+All core infrastructure stays free.
+
+---
+
 ## Philosophy
 
 - **Speed over perfection** — ship daily, improve weekly
@@ -118,27 +132,7 @@ Detailed setup guides are in `/docs`.
 - **Leverage compounds** — every piece of content and every connection should make the next one easier
 - **Income is a lagging indicator of influence** — build the audience and the offers follow
 - **Keep the surface area small** — fewer tools, higher skill with them
-
----
-
-## Monetization Paths Built In
-
-This system is designed so income can appear early:
-
-- Digital products (guides, templates, prompt packs, mini-tools)
-- Affiliate offers that match the content you create
-- High-ticket services once you have proof
-- Audience-backed products (newsletter sponsorships, paid community, etc.)
-- Open-core / paid hosted versions if you want to productize the system itself
-
----
-
-## Who this is for
-
-- Builders who already use AI daily and want it to produce real-world power
-- Creators who are tired of posting into the void
-- Operators who want a side income stream that scales with attention
-- Anyone who understands that the bottleneck is no longer ideas or tools — it is consistent execution and distribution
+- **Free infrastructure only** — GitHub, free Actions, free Telegram, free Pages
 
 ---
 
@@ -150,7 +144,7 @@ This system is designed so income can appear early:
 - [ ] One-click local agent setup
 - [ ] Better scoring / ranking of content
 - [ ] Multi-agent collaboration patterns
-- [ ] Hosted version (optional paid)
+- [ ] Optional hosted version (paid)
 
 ---
 
@@ -164,4 +158,4 @@ If you make money or build something powerful with it, consider starring the rep
 **Start today.**  
 The people who win the next cycle are the ones who turn AI into a compounding system instead of a toy.
 
-→ [Telegram bot](https://t.me/AIflex2BOT)  ·  [Quickstart](docs/quickstart.md)  ·  [Telegram docs](docs/telegram.md)
+→ [Telegram bot](https://t.me/AIflex2BOT) · [Digital Factory](https://github.com/ram133/digital_factory) · [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md) · [NEWS](https://github.com/ram133/NEWS)
