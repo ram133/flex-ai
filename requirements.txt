@@ -1,5 +1,5 @@
 python-telegram-bot>=22.0
-python-dotenv>=1.0.0
+python-dotenv>=1.2.4
 
 # Optional AI providers (uncomment what you use)
 # openai>=1.0.0
