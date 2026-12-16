@@ -1,0 +1,31 @@
+name: Feature / Module Request
+description: Suggest a new free module or capability for Flex AI
+title: "[Feature] "
+labels: ["enhancement", "feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a new free module, agent pattern, or capability for the Flex AI leverage system.
+        Must stay free-infrastructure only.
+  - type: input
+    id: summary
+    attributes:
+      label: Short summary
+      placeholder: e.g. Daily content agent loop
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: What should it do? How does it create leverage or income potential?
+    validations:
+      required: true
+  - type: textarea
+    id: free_path
+    attributes:
+      label: Free implementation notes
+      placeholder: Python + free Actions + local tools preferred
+    validations:
+      required: true
