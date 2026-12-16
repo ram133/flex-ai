@@ -13,7 +13,7 @@ This system turns AI into a **personal leverage engine** that compounds daily.
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/ram133)
 
-> **Star this repo** if the system helps you. **Watch** for updates. Share it with builders who need leverage.
+> **⭐ Star this repo** if the system helps you. **Watch** for updates. Share it with builders who need leverage.
 
 ---
 
@@ -117,8 +117,8 @@ Detailed setup guides are in `/docs`.
 ## Free Monetization Paths Built In
 
 - Digital products (guides, templates, prompt packs, mini-tools)
-- Affiliate offers via [Affiliates27bot](https://t.me/Affiliates27bot)
-- High-ticket services once you have proof ([services](https://github.com/ram133/services))
+- Affiliate offers via [Affiliates27bot](https://t.me/Affiliates27bot) — highest priority free cash engine
+- High-ticket services once you have proof ([services](https://github.com/ram133/services) — $1/min)
 - Audience-backed products
 - Open-core / optional paid versions later if desired
 - Support via [GitHub Sponsors](https://github.com/sponsors/ram133)
